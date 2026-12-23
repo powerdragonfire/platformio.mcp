@@ -1,4 +1,6 @@
 <h1 align="center">platformio.mcp</h1>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-powerdragonfire-platformio-mcp-c8e7813d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-powerdragonfire-platformio-mcp-c8e7813d)
+
 
 <p align="center">
   <b>Give your AI coding agent hands on real hardware.</b><br>
