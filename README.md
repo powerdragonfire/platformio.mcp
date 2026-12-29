@@ -1,6 +1,4 @@
 <h1 align="center">platformio.mcp</h1>
-[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-powerdragonfire-platformio-mcp-c8e7813d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-powerdragonfire-platformio-mcp-c8e7813d)
-
 
 <p align="center">
   <b>Give your AI coding agent hands on real hardware.</b><br>
@@ -14,6 +12,7 @@
   <img alt="Tools" src="https://img.shields.io/badge/MCP%20tools-44-6f42c1">
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
   <a href="https://buymeacoffee.com/powerdragonfire"><img alt="Buy Me a Coffee" src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black"></a>
+  <a href="https://www.tensorblock.co/mcp/servers/github-powerdragonfire-platformio-mcp-c8e7813d"><img alt="Indexed on TensorBlock MCP Index" src="https://mcp-index.tensorblock.co/v1/servers/github-powerdragonfire-platformio-mcp-c8e7813d/badge.svg"></a>
 </p>
 
 <p align="center">
